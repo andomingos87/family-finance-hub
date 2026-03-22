@@ -1,0 +1,10 @@
+---
+description: Deploy de Edge Functions Supabase com project-ref e flags JWT corretas
+---
+
+# Edge Functions — deploy
+
+- Project ref obrigatório: `awqtzoefutnfmnbomujt`
+- Antes do deploy, classificar a função em `docs/edge-functions-publicas-e-protegidas.md`
+- Públicas: `supabase functions deploy <name> --project-ref awqtzoefutnfmnbomujt --no-verify-jwt`
+- Protegidas: `supabase functions deploy <name> --project-ref awqtzoefutnfmnbomujt` (sem `--no-verify-jwt`)

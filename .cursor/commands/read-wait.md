@@ -1,0 +1,1 @@
+Leia e compreenda apenas e aguarde por novas instruções
