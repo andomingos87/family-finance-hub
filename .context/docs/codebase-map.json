@@ -1,0 +1,822 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-03-22T20:51:23.510Z",
+  "stack": {
+    "primaryLanguage": "typescript",
+    "languages": [
+      "javascript",
+      "typescript"
+    ],
+    "frameworks": [],
+    "buildTools": [
+      "vite"
+    ],
+    "testFrameworks": [],
+    "packageManager": "npm",
+    "isMonorepo": false,
+    "hasDocker": false,
+    "hasCI": false
+  },
+  "structure": {
+    "totalFiles": 43,
+    "rootPath": ".",
+    "topDirectories": [
+      {
+        "name": "docs",
+        "fileCount": 6,
+        "description": "Documentation files"
+      },
+      {
+        "name": "src",
+        "fileCount": 24,
+        "description": "Source code root"
+      },
+      {
+        "name": "supabase",
+        "fileCount": 3,
+        "description": "Module directory"
+      }
+    ],
+    "languageDistribution": [
+      {
+        "extension": ".ts",
+        "count": 14
+      },
+      {
+        "extension": ".tsx",
+        "count": 11
+      },
+      {
+        "extension": ".md",
+        "count": 7
+      },
+      {
+        "extension": ".json",
+        "count": 5
+      },
+      {
+        "extension": ".html",
+        "count": 1
+      },
+      {
+        "extension": ".js",
+        "count": 1
+      },
+      {
+        "extension": ".jpg",
+        "count": 1
+      },
+      {
+        "extension": ".toml",
+        "count": 1
+      },
+      {
+        "extension": ".css",
+        "count": 1
+      },
+      {
+        "extension": ".sql",
+        "count": 1
+      }
+    ]
+  },
+  "architecture": {
+    "layers": [
+      {
+        "name": "Repositories",
+        "description": "Data access and persistence",
+        "directories": [
+          "src\\types"
+        ],
+        "symbolCount": 11,
+        "dependsOn": []
+      },
+      {
+        "name": "Utils",
+        "description": "Shared utilities and helpers",
+        "directories": [
+          "src\\lib"
+        ],
+        "symbolCount": 7,
+        "dependsOn": []
+      },
+      {
+        "name": "Models",
+        "description": "Data structures and domain objects",
+        "directories": [
+          "src\\features\\transactions"
+        ],
+        "symbolCount": 4,
+        "dependsOn": []
+      },
+      {
+        "name": "Components",
+        "description": "UI components and views",
+        "directories": [
+          "src\\pages",
+          "src\\components"
+        ],
+        "symbolCount": 24,
+        "dependsOn": []
+      }
+    ],
+    "patterns": [],
+    "entryPoints": [
+      "supabase\\functions\\hello\\index.ts",
+      "src\\main.tsx"
+    ],
+    "mainEntryPoints": [
+      "supabase\\functions\\hello\\index.ts",
+      "src\\main.tsx"
+    ],
+    "moduleExports": []
+  },
+  "symbols": {
+    "classes": [],
+    "interfaces": [
+      {
+        "name": "Category",
+        "kind": "interface",
+        "file": "src\\types\\database.ts",
+        "line": 34,
+        "exported": true
+      },
+      {
+        "name": "Family",
+        "kind": "interface",
+        "file": "src\\types\\database.ts",
+        "line": 20,
+        "exported": true
+      },
+      {
+        "name": "FamilyMember",
+        "kind": "interface",
+        "file": "src\\types\\database.ts",
+        "line": 26,
+        "exported": true
+      },
+      {
+        "name": "TransactionRow",
+        "kind": "interface",
+        "file": "src\\types\\database.ts",
+        "line": 45,
+        "exported": true
+      },
+      {
+        "name": "ImportMeta",
+        "kind": "interface",
+        "file": "src\\vite-env.d.ts",
+        "line": 8,
+        "exported": false
+      },
+      {
+        "name": "ImportMetaEnv",
+        "kind": "interface",
+        "file": "src\\vite-env.d.ts",
+        "line": 3,
+        "exported": false
+      }
+    ],
+    "functions": [
+      {
+        "name": "AppLayout",
+        "kind": "function",
+        "file": "src\\layouts\\AppLayout.tsx",
+        "line": 12,
+        "exported": true
+      },
+      {
+        "name": "AuthProvider",
+        "kind": "function",
+        "file": "src\\contexts\\AuthProvider.tsx",
+        "line": 12,
+        "exported": true
+      },
+      {
+        "name": "buildTransactionRows",
+        "kind": "function",
+        "file": "src\\features\\transactions\\buildTransactionInserts.ts",
+        "line": 32,
+        "exported": true
+      },
+      {
+        "name": "CategoriesPage",
+        "kind": "function",
+        "file": "src\\pages\\CategoriesPage.tsx",
+        "line": 8,
+        "exported": true
+      },
+      {
+        "name": "DashboardPage",
+        "kind": "function",
+        "file": "src\\pages\\DashboardPage.tsx",
+        "line": 19,
+        "exported": true
+      },
+      {
+        "name": "ensureFamilyForUser",
+        "kind": "function",
+        "file": "src\\lib\\bootstrapFamily.ts",
+        "line": 6,
+        "exported": true
+      },
+      {
+        "name": "ExpensePage",
+        "kind": "function",
+        "file": "src\\pages\\ExpensePage.tsx",
+        "line": 14,
+        "exported": true
+      },
+      {
+        "name": "formatDateShort",
+        "kind": "function",
+        "file": "src\\lib\\format.ts",
+        "line": 11,
+        "exported": true
+      },
+      {
+        "name": "formatMoneyBRL",
+        "kind": "function",
+        "file": "src\\lib\\format.ts",
+        "line": 4,
+        "exported": true
+      },
+      {
+        "name": "generateInstallmentDates",
+        "kind": "function",
+        "file": "src\\lib\\recurrence.ts",
+        "line": 67,
+        "exported": true
+      },
+      {
+        "name": "generateRecurrenceDates",
+        "kind": "function",
+        "file": "src\\lib\\recurrence.ts",
+        "line": 36,
+        "exported": true
+      },
+      {
+        "name": "IncomePage",
+        "kind": "function",
+        "file": "src\\pages\\IncomePage.tsx",
+        "line": 17,
+        "exported": true
+      },
+      {
+        "name": "isDateInRange",
+        "kind": "function",
+        "file": "src\\lib\\recurrence.ts",
+        "line": 83,
+        "exported": true
+      },
+      {
+        "name": "LoginPage",
+        "kind": "function",
+        "file": "src\\pages\\LoginPage.tsx",
+        "line": 6,
+        "exported": true
+      },
+      {
+        "name": "TransactionEntryPage",
+        "kind": "function",
+        "file": "src\\pages\\TransactionEntryPage.tsx",
+        "line": 21,
+        "exported": true
+      },
+      {
+        "name": "TransactionList",
+        "kind": "function",
+        "file": "src\\components\\TransactionList.tsx",
+        "line": 73,
+        "exported": true
+      },
+      {
+        "name": "useAuth",
+        "kind": "function",
+        "file": "src\\hooks\\useAuth.ts",
+        "line": 4,
+        "exported": true
+      },
+      {
+        "name": "useCategories",
+        "kind": "function",
+        "file": "src\\hooks\\useCategories.ts",
+        "line": 5,
+        "exported": true
+      },
+      {
+        "name": "useDeleteTransaction",
+        "kind": "function",
+        "file": "src\\hooks\\useTransactions.ts",
+        "line": 28,
+        "exported": true
+      },
+      {
+        "name": "useTransactions",
+        "kind": "function",
+        "file": "src\\hooks\\useTransactions.ts",
+        "line": 5,
+        "exported": true
+      },
+      {
+        "name": "useUpdateTransactionStatus",
+        "kind": "function",
+        "file": "src\\hooks\\useTransactions.ts",
+        "line": 43,
+        "exported": true
+      },
+      {
+        "name": "addByFrequency",
+        "kind": "function",
+        "file": "src\\lib\\recurrence.ts",
+        "line": 13,
+        "exported": false
+      },
+      {
+        "name": "categoryLabel",
+        "kind": "function",
+        "file": "src\\components\\TransactionList.tsx",
+        "line": 29,
+        "exported": false
+      },
+      {
+        "name": "catName",
+        "kind": "function",
+        "file": "src\\components\\TransactionList.tsx",
+        "line": 50,
+        "exported": false
+      },
+      {
+        "name": "defaultStatus",
+        "kind": "function",
+        "file": "src\\features\\transactions\\buildTransactionInserts.ts",
+        "line": 28,
+        "exported": false
+      },
+      {
+        "name": "isRouteKind",
+        "kind": "function",
+        "file": "src\\pages\\TransactionEntryPage.tsx",
+        "line": 17,
+        "exported": false
+      },
+      {
+        "name": "monthValue",
+        "kind": "function",
+        "file": "src\\pages\\IncomePage.tsx",
+        "line": 12,
+        "exported": false
+      },
+      {
+        "name": "monthValue",
+        "kind": "function",
+        "file": "src\\pages\\ExpensePage.tsx",
+        "line": 9,
+        "exported": false
+      },
+      {
+        "name": "monthValue",
+        "kind": "function",
+        "file": "src\\pages\\DashboardPage.tsx",
+        "line": 14,
+        "exported": false
+      },
+      {
+        "name": "Protected",
+        "kind": "function",
+        "file": "src\\App.tsx",
+        "line": 15,
+        "exported": false
+      }
+    ],
+    "types": [
+      {
+        "name": "AuthContextValue",
+        "kind": "type",
+        "file": "src\\contexts\\auth-context.ts",
+        "line": 4,
+        "exported": true
+      },
+      {
+        "name": "BuildArgs",
+        "kind": "type",
+        "file": "src\\features\\transactions\\buildTransactionInserts.ts",
+        "line": 12,
+        "exported": true
+      },
+      {
+        "name": "CategoryKind",
+        "kind": "type",
+        "file": "src\\types\\database.ts",
+        "line": 1,
+        "exported": true
+      },
+      {
+        "name": "EntryMode",
+        "kind": "type",
+        "file": "src\\types\\database.ts",
+        "line": 7,
+        "exported": true
+      },
+      {
+        "name": "ExpenseFormParsed",
+        "kind": "type",
+        "file": "src\\features\\transactions\\transactionSchema.ts",
+        "line": 77,
+        "exported": true
+      },
+      {
+        "name": "ExpenseFormValues",
+        "kind": "type",
+        "file": "src\\features\\transactions\\transactionSchema.ts",
+        "line": 40,
+        "exported": true
+      },
+      {
+        "name": "ExpenseKind",
+        "kind": "type",
+        "file": "src\\types\\database.ts",
+        "line": 5,
+        "exported": true
+      },
+      {
+        "name": "FormKind",
+        "kind": "type",
+        "file": "src\\features\\transactions\\buildTransactionInserts.ts",
+        "line": 10,
+        "exported": true
+      },
+      {
+        "name": "IncomeFormParsed",
+        "kind": "type",
+        "file": "src\\features\\transactions\\transactionSchema.ts",
+        "line": 76,
+        "exported": true
+      },
+      {
+        "name": "IncomeFormValues",
+        "kind": "type",
+        "file": "src\\features\\transactions\\transactionSchema.ts",
+        "line": 39,
+        "exported": true
+      },
+      {
+        "name": "IncomeSource",
+        "kind": "type",
+        "file": "src\\types\\database.ts",
+        "line": 3,
+        "exported": true
+      },
+      {
+        "name": "KindFilter",
+        "kind": "type",
+        "file": "src\\components\\TransactionList.tsx",
+        "line": 8,
+        "exported": true
+      },
+      {
+        "name": "RecurrenceFrequency",
+        "kind": "type",
+        "file": "src\\types\\database.ts",
+        "line": 9,
+        "exported": true
+      },
+      {
+        "name": "SortKey",
+        "kind": "type",
+        "file": "src\\components\\TransactionList.tsx",
+        "line": 10,
+        "exported": true
+      },
+      {
+        "name": "TransactionKind",
+        "kind": "type",
+        "file": "src\\types\\database.ts",
+        "line": 16,
+        "exported": true
+      },
+      {
+        "name": "TransactionStatus",
+        "kind": "type",
+        "file": "src\\types\\database.ts",
+        "line": 18,
+        "exported": true
+      },
+      {
+        "name": "KindFilter",
+        "kind": "type",
+        "file": "src\\pages\\DashboardPage.tsx",
+        "line": 5,
+        "exported": false
+      },
+      {
+        "name": "Props",
+        "kind": "type",
+        "file": "src\\components\\TransactionList.tsx",
+        "line": 17,
+        "exported": false
+      },
+      {
+        "name": "RouteKind",
+        "kind": "type",
+        "file": "src\\pages\\TransactionEntryPage.tsx",
+        "line": 15,
+        "exported": false
+      },
+      {
+        "name": "SortKey",
+        "kind": "type",
+        "file": "src\\pages\\IncomePage.tsx",
+        "line": 4,
+        "exported": false
+      },
+      {
+        "name": "SortKey",
+        "kind": "type",
+        "file": "src\\pages\\DashboardPage.tsx",
+        "line": 6,
+        "exported": false
+      }
+    ],
+    "enums": []
+  },
+  "publicAPI": [
+    {
+      "name": "AppLayout",
+      "kind": "function",
+      "file": "src\\layouts\\AppLayout.tsx",
+      "line": 12,
+      "exported": true
+    },
+    {
+      "name": "AuthContextValue",
+      "kind": "type",
+      "file": "src\\contexts\\auth-context.ts",
+      "line": 4,
+      "exported": true
+    },
+    {
+      "name": "AuthProvider",
+      "kind": "function",
+      "file": "src\\contexts\\AuthProvider.tsx",
+      "line": 12,
+      "exported": true
+    },
+    {
+      "name": "BuildArgs",
+      "kind": "type",
+      "file": "src\\features\\transactions\\buildTransactionInserts.ts",
+      "line": 12,
+      "exported": true
+    },
+    {
+      "name": "buildTransactionRows",
+      "kind": "function",
+      "file": "src\\features\\transactions\\buildTransactionInserts.ts",
+      "line": 32,
+      "exported": true
+    },
+    {
+      "name": "CategoriesPage",
+      "kind": "function",
+      "file": "src\\pages\\CategoriesPage.tsx",
+      "line": 8,
+      "exported": true
+    },
+    {
+      "name": "Category",
+      "kind": "interface",
+      "file": "src\\types\\database.ts",
+      "line": 34,
+      "exported": true
+    },
+    {
+      "name": "CategoryKind",
+      "kind": "type",
+      "file": "src\\types\\database.ts",
+      "line": 1,
+      "exported": true
+    },
+    {
+      "name": "DashboardPage",
+      "kind": "function",
+      "file": "src\\pages\\DashboardPage.tsx",
+      "line": 19,
+      "exported": true
+    },
+    {
+      "name": "ensureFamilyForUser",
+      "kind": "function",
+      "file": "src\\lib\\bootstrapFamily.ts",
+      "line": 6,
+      "exported": true
+    },
+    {
+      "name": "EntryMode",
+      "kind": "type",
+      "file": "src\\types\\database.ts",
+      "line": 7,
+      "exported": true
+    },
+    {
+      "name": "ExpenseFormParsed",
+      "kind": "type",
+      "file": "src\\features\\transactions\\transactionSchema.ts",
+      "line": 77,
+      "exported": true
+    },
+    {
+      "name": "ExpenseFormValues",
+      "kind": "type",
+      "file": "src\\features\\transactions\\transactionSchema.ts",
+      "line": 40,
+      "exported": true
+    },
+    {
+      "name": "ExpenseKind",
+      "kind": "type",
+      "file": "src\\types\\database.ts",
+      "line": 5,
+      "exported": true
+    },
+    {
+      "name": "ExpensePage",
+      "kind": "function",
+      "file": "src\\pages\\ExpensePage.tsx",
+      "line": 14,
+      "exported": true
+    },
+    {
+      "name": "Family",
+      "kind": "interface",
+      "file": "src\\types\\database.ts",
+      "line": 20,
+      "exported": true
+    },
+    {
+      "name": "FamilyMember",
+      "kind": "interface",
+      "file": "src\\types\\database.ts",
+      "line": 26,
+      "exported": true
+    },
+    {
+      "name": "formatDateShort",
+      "kind": "function",
+      "file": "src\\lib\\format.ts",
+      "line": 11,
+      "exported": true
+    },
+    {
+      "name": "formatMoneyBRL",
+      "kind": "function",
+      "file": "src\\lib\\format.ts",
+      "line": 4,
+      "exported": true
+    },
+    {
+      "name": "FormKind",
+      "kind": "type",
+      "file": "src\\features\\transactions\\buildTransactionInserts.ts",
+      "line": 10,
+      "exported": true
+    },
+    {
+      "name": "generateInstallmentDates",
+      "kind": "function",
+      "file": "src\\lib\\recurrence.ts",
+      "line": 67,
+      "exported": true
+    },
+    {
+      "name": "generateRecurrenceDates",
+      "kind": "function",
+      "file": "src\\lib\\recurrence.ts",
+      "line": 36,
+      "exported": true
+    },
+    {
+      "name": "IncomeFormParsed",
+      "kind": "type",
+      "file": "src\\features\\transactions\\transactionSchema.ts",
+      "line": 76,
+      "exported": true
+    },
+    {
+      "name": "IncomeFormValues",
+      "kind": "type",
+      "file": "src\\features\\transactions\\transactionSchema.ts",
+      "line": 39,
+      "exported": true
+    },
+    {
+      "name": "IncomePage",
+      "kind": "function",
+      "file": "src\\pages\\IncomePage.tsx",
+      "line": 17,
+      "exported": true
+    },
+    {
+      "name": "IncomeSource",
+      "kind": "type",
+      "file": "src\\types\\database.ts",
+      "line": 3,
+      "exported": true
+    },
+    {
+      "name": "isDateInRange",
+      "kind": "function",
+      "file": "src\\lib\\recurrence.ts",
+      "line": 83,
+      "exported": true
+    },
+    {
+      "name": "KindFilter",
+      "kind": "type",
+      "file": "src\\components\\TransactionList.tsx",
+      "line": 8,
+      "exported": true
+    },
+    {
+      "name": "LoginPage",
+      "kind": "function",
+      "file": "src\\pages\\LoginPage.tsx",
+      "line": 6,
+      "exported": true
+    },
+    {
+      "name": "RecurrenceFrequency",
+      "kind": "type",
+      "file": "src\\types\\database.ts",
+      "line": 9,
+      "exported": true
+    }
+  ],
+  "dependencies": {
+    "mostImported": [
+      {
+        "file": "src\\App.tsx",
+        "importedBy": 1,
+        "description": "Source code root"
+      }
+    ]
+  },
+  "stats": {
+    "totalSymbols": 61,
+    "exportedSymbols": 41,
+    "analysisTimeMs": 41
+  },
+  "keyFiles": [
+    {
+      "path": "src\\main.tsx",
+      "description": "Source code root",
+      "category": "entrypoint"
+    },
+    {
+      "path": "supabase\\functions\\hello\\index.ts",
+      "description": "Module exports",
+      "category": "entrypoint"
+    },
+    {
+      "path": "eslint.config.js",
+      "description": "Tool configuration",
+      "category": "config"
+    },
+    {
+      "path": "package.json",
+      "description": "Package manifest",
+      "category": "config"
+    },
+    {
+      "path": "tsconfig.json",
+      "description": "TypeScript configuration",
+      "category": "config"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "description": "TypeScript configuration",
+      "category": "config"
+    },
+    {
+      "path": "vite.config.ts",
+      "description": "Tool configuration",
+      "category": "config"
+    }
+  ],
+  "navigation": {
+    "tests": "src/**/*.test.ts",
+    "config": [
+      "package.json",
+      "tsconfig.json",
+      "tsconfig.*.json",
+      "eslint.config.js",
+      "vite.config.ts"
+    ],
+    "types": [
+      "src\\vite-env.d.ts"
+    ],
+    "mainLogic": [
+      "src"
+    ]
+  }
+}

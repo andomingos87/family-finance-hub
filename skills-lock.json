@@ -1,10 +1,50 @@
 {
   "version": 1,
   "skills": {
+    "Bug Investigation": {
+      "source": "C:\\Users\\asdom\\OneDrive\\Documentos\\Projetos\\family-finance-hub\\.context\\skills",
+      "sourceType": "local",
+      "computedHash": "f0e64871c70682d16537b7720e762a59106b27eaa0e29256b20004754fc67985"
+    },
+    "Code Review": {
+      "source": "C:\\Users\\asdom\\OneDrive\\Documentos\\Projetos\\family-finance-hub\\.context\\skills",
+      "sourceType": "local",
+      "computedHash": "08a622d6f4997d22399c6371ced4af774bde0ccf6aa7878f59cbc2f113fc90c1"
+    },
+    "Commit Message": {
+      "source": "C:\\Users\\asdom\\OneDrive\\Documentos\\Projetos\\family-finance-hub\\.context\\skills",
+      "sourceType": "local",
+      "computedHash": "79d16f4c1a10a1fdb1c7c00a65465e5cdbc0823aa4d2668b4aaaf19c42d0170a"
+    },
+    "Documentation": {
+      "source": "C:\\Users\\asdom\\OneDrive\\Documentos\\Projetos\\family-finance-hub\\.context\\skills",
+      "sourceType": "local",
+      "computedHash": "ee210af9b9207743ee5e98e3d9f8fab29ae87f05a0fac17ae2d673ea0a6fafab"
+    },
+    "Pr Review": {
+      "source": "C:\\Users\\asdom\\OneDrive\\Documentos\\Projetos\\family-finance-hub\\.context\\skills",
+      "sourceType": "local",
+      "computedHash": "1a650a079780299453d4411601594576d80fce0901cc4432cad09518b1f65e96"
+    },
+    "Security Audit": {
+      "source": "C:\\Users\\asdom\\OneDrive\\Documentos\\Projetos\\family-finance-hub\\.context\\skills",
+      "sourceType": "local",
+      "computedHash": "ac9a5f4aefcccdf3a855598e7847132640fef1b3468a9c2fb18d80fe93a6550d"
+    },
+    "Test Generation": {
+      "source": "C:\\Users\\asdom\\OneDrive\\Documentos\\Projetos\\family-finance-hub\\.context\\skills",
+      "sourceType": "local",
+      "computedHash": "51217c973a5a87fcffd40f38636a02a4239d7b4c2cf7f2691eaebc6555a6c003"
+    },
     "ai-image-generation": {
       "source": "inferen-sh/skills",
       "sourceType": "github",
       "computedHash": "9ee6d37669b89f87bb0b1e1f89bf06cca35d69d461786a3fb847b07c4f2c8375"
+    },
+    "check-compiler-errors": {
+      "source": "C:\\Users\\asdom\\.cursor\\plugins\\cache\\cursor-public\\cursor-team-kit\\e2a9918787654e001453044ea742eed826287064\\skills",
+      "sourceType": "local",
+      "computedHash": "313f724aa2f63289d7dd1296cf7bd1049ca4930f22377cdff3ccece687c47fa7"
     },
     "find-skills": {
       "source": "vercel-labs/skills",
@@ -20,6 +60,16 @@
       "source": "anthropics/skills",
       "sourceType": "github",
       "computedHash": "57f470f512f45bdac598e302bc72fd62bf2b649fc7fad032efe97720149cde4d"
+    },
+    "systematic-debugging": {
+      "source": "C:\\Users\\asdom\\.cursor\\plugins\\cache\\cursor-public\\superpowers\\8ea39819eed74fe2a0338e71789f06b30e953041\\skills",
+      "sourceType": "local",
+      "computedHash": "72e9ab72627e4fd8ed26a582e82309a98ecdc4f6e1c99418430ac05682c9e91d"
+    },
+    "test-driven-development": {
+      "source": "C:\\Users\\asdom\\.cursor\\plugins\\cache\\cursor-public\\superpowers\\8ea39819eed74fe2a0338e71789f06b30e953041\\skills",
+      "sourceType": "local",
+      "computedHash": "126f1ebf6ccd414f42544f6e83d8cc5adb089e1108eaffb7c400701e37eecd9f"
     }
   }
 }
